@@ -22,7 +22,7 @@ I’m based in Virginia and interested in service desk leadership, IAM, and IT o
 
 - **Service Desk Queue Recovery Simulator.** With three analysts and 76 synthetic tickets, earliest-deadline dispatch raised on-time starts from 57 to 70. With two analysts the same rule dropped total on-time starts from 22 to 17. [Shift comparison](https://jintkim12.github.io/service-desk-queue-recovery-simulator/) · [Repository](https://github.com/jintkim12/service-desk-queue-recovery-simulator)
 - **Role Change Access Review.** A reviewer cleared the initial findings on November 25. When exception EX-021 expired on December 1, the employee still inherited case-edit access. [Review the grant path](https://jintkim12.github.io/role-change-access-review/) · [Repository](https://github.com/jintkim12/role-change-access-review)
-- **Backup Restore Verification Lab.** Three SQLite restores passed integrity checks. One was 15 minutes stale and another routed an urgent ticket to the wrong team. Only the reference copy was ready for handoff. [Recovery checks and source](https://github.com/jintkim12/backup-restore-verification-lab)
+- **Backup Restore Verification Lab.** Three SQLite restores passed integrity checks. One was 15 minutes stale and another routed an urgent ticket to the wrong team. Only the reference copy was ready for handoff. [Recovery acceptance sheet](https://jintkim12.github.io/backup-restore-verification-lab/) · [Repository](https://github.com/jintkim12/backup-restore-verification-lab)
 
 ## Certifications and education
 
