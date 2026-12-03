@@ -6,23 +6,20 @@ Before becoming team lead, I resolved 25–40 tickets a day in an environment se
 
 I’m based in Virginia and interested in service desk leadership, IAM, and IT operations roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/jin-tae-kim-09a6a5176/).
 
-## Cybersecurity projects
-
-- **Forensic Custody Verifier.** An exhibit’s hash matched and all three receipts were authentic. An independent checkpoint showed that a fourth handoff was missing. Inspect this case alongside a changed file, an unauthorized handoff and a timestamp discrepancy. [Case explorer](https://jintkim12.github.io/forensic-custody-verifier/) · [Source and tests](https://github.com/jintkim12/forensic-custody-verifier)
-- **Email Authentication Rollout Lab.** An approved payroll provider passed SPF for its own domain, but its mail failed DMARC alignment. Compare receiver evidence across a signing repair and a later regression, then switch policies to see which other approved streams would be affected. [Interactive lab](https://jintkim12.github.io/dmarc-rollout-lab/) · [Source and fixtures](https://github.com/jintkim12/dmarc-rollout-lab)
-
-## Infrastructure and reliability projects
-
-- **Data Center Network Maintenance Planner.** A spine failure during a simulated maintenance window left 6 of 36 Gbps unroutable. The planner found a different order for the same six changes that passed all 246 capacity checks. Switch schedules in the demo to see the same failure play out. [Live planner](https://jintkim12.github.io/network-maintenance-planner/) · [Source and verification](https://github.com/jintkim12/network-maintenance-planner)
-- **SLO Incident Replay.** Two alert rules opened the same number of incidents on a local checkout service. One caught both sustained failures. The other paged on a brief burst and missed a 42-minute degradation. Scrub through the replay to see exactly when each alert fired. [Live replay](https://jintkim12.github.io/slo-incident-replay/) · [Source and tests](https://github.com/jintkim12/slo-incident-replay)
-- **LAN Inference Fleet.** When the dispatcher restarts, it has to distinguish work still waiting from work a GPU worker might already have started. [Queue recovery test notes](work-samples/lan-inference-fleet.md)
-- **Auto-Clipper.** A proposed video clip started in the middle of a word. The boundary test shows why moving the cut to the start of that word still clipped the one before it. [Annotated timing example](work-samples/auto-clipper.md)
-
 ## Pinned projects
 
-- **Service Desk Queue Recovery Simulator.** With three analysts and 76 synthetic tickets, earliest-deadline dispatch raised on-time starts from 57 to 70. With two analysts the same rule dropped total on-time starts from 22 to 17. [Shift comparison](https://jintkim12.github.io/service-desk-queue-recovery-simulator/) · [Repository](https://github.com/jintkim12/service-desk-queue-recovery-simulator)
 - **Role Change Access Review.** A reviewer cleared the initial findings on November 25. When exception EX-021 expired on December 1, the employee still inherited case-edit access. [Review the grant path](https://jintkim12.github.io/role-change-access-review/) · [Repository](https://github.com/jintkim12/role-change-access-review)
+- **Data Center Network Maintenance Planner.** A spine failure during a simulated maintenance window left 6 of 36 Gbps unroutable. The planner found a different order for the same six changes that passed all 246 capacity checks. Switch schedules in the demo to see the same failure play out. [Live planner](https://jintkim12.github.io/network-maintenance-planner/) · [Source and verification](https://github.com/jintkim12/network-maintenance-planner)
+- **Email Authentication Rollout Lab.** An approved payroll provider passed SPF for its own domain, but its mail failed DMARC alignment. Compare receiver evidence across a signing repair and a later regression, then switch policies to see which other approved streams would be affected. [Interactive lab](https://jintkim12.github.io/dmarc-rollout-lab/) · [Source and fixtures](https://github.com/jintkim12/dmarc-rollout-lab)
+
+## Other projects
+
+- **Forensic Custody Verifier.** An exhibit’s hash matched and all three receipts were authentic. An independent checkpoint showed that a fourth handoff was missing. Inspect this case alongside a changed file, an unauthorized handoff and a timestamp discrepancy. [Case explorer](https://jintkim12.github.io/forensic-custody-verifier/) · [Source and tests](https://github.com/jintkim12/forensic-custody-verifier)
+- **SLO Incident Replay.** Two alert rules opened the same number of incidents on a local checkout service. One caught both sustained failures. The other paged on a brief burst and missed a 42-minute degradation. Scrub through the replay to see exactly when each alert fired. [Live replay](https://jintkim12.github.io/slo-incident-replay/) · [Source and tests](https://github.com/jintkim12/slo-incident-replay)
 - **Backup Restore Verification Lab.** Three SQLite restores passed integrity checks. One was 15 minutes stale and another routed an urgent ticket to the wrong team. Only the reference copy was ready for handoff. [Recovery acceptance sheet](https://jintkim12.github.io/backup-restore-verification-lab/) · [Repository](https://github.com/jintkim12/backup-restore-verification-lab)
+- **Service Desk Queue Recovery Simulator.** With three analysts and 76 synthetic tickets, earliest-deadline dispatch raised on-time starts from 57 to 70. With two analysts the same rule dropped total on-time starts from 22 to 17. [Shift comparison](https://jintkim12.github.io/service-desk-queue-recovery-simulator/) · [Repository](https://github.com/jintkim12/service-desk-queue-recovery-simulator)
+- **LAN Inference Fleet.** When the dispatcher restarts, it has to distinguish work still waiting from work a GPU worker might already have started. [Queue recovery test notes](work-samples/lan-inference-fleet.md)
+- **Auto-Clipper.** A proposed video clip started in the middle of a word. The boundary test shows why moving the cut to the start of that word still clipped the one before it. [Annotated timing example](work-samples/auto-clipper.md)
 
 ## Certifications and education
 
