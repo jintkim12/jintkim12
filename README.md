@@ -6,6 +6,11 @@ Before becoming team lead, I resolved 25–40 tickets a day in an environment se
 
 I’m based in Virginia and interested in service desk leadership, IAM, and IT operations roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/jin-tae-kim-09a6a5176/).
 
+## Infrastructure and reliability projects
+
+- **Data Center Network Maintenance Planner.** A spine failure during a simulated maintenance window left 6 of 36 Gbps unroutable. The planner found a different order for the same six changes that passed all 246 capacity checks. Switch schedules in the demo to see the same failure play out. [Live planner](https://jintkim12.github.io/network-maintenance-planner/) · [Source and verification](https://github.com/jintkim12/network-maintenance-planner)
+- **SLO Incident Replay.** Two alert rules opened the same number of incidents on a local checkout service. One caught both sustained failures. The other paged on a brief burst and missed a 42-minute degradation. Scrub through the replay to see exactly when each alert fired. [Live replay](https://jintkim12.github.io/slo-incident-replay/) · [Source and tests](https://github.com/jintkim12/slo-incident-replay)
+
 ## Pinned projects
 
 These Python projects use synthetic data to explore decisions an IT team faces on shift. Each repository includes a one-page work sample, the source code, and tests.
