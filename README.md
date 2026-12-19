@@ -6,6 +6,10 @@ Before becoming team lead, I resolved 25–40 tickets a day in an environment se
 
 I’m based in Virginia and interested in service desk leadership, IAM, and IT operations roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/jin-tae-kim-09a6a5176/).
 
+## Open-source developer tool
+
+**[Tarbloom](https://jintkim12.github.io/tarbloom/)** compares two npm releases in your browser. Try the example to spot a missing TypeScript declaration and a removed export, or drop in your own `.tgz` files. Both stay on your device. [Source and CLI](https://github.com/jintkim12/tarbloom) · [Share what you found](https://github.com/jintkim12/tarbloom/discussions/1)
+
 ## Pinned projects
 
 - **Role Change Access Review.** A reviewer cleared the initial findings on November 25. When exception EX-021 expired on December 1, the employee still inherited case-edit access. [Review the grant path](https://jintkim12.github.io/role-change-access-review/) · [Repository](https://github.com/jintkim12/role-change-access-review)
